@@ -1,0 +1,21 @@
+# Robots.txt for Rathi Hospital Website
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /about.html
+Allow: /services.html
+Allow: /doctors.html
+Allow: /contact.html
+Allow: /css/
+Allow: /images/
+Allow: /js/
+
+# Disallow private or duplicate content
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemap location
+Sitemap: https://rathihospitalsikar.com/sitemap.xml
+
+# Crawl delay (in seconds)
+Crawl-delay: 1
