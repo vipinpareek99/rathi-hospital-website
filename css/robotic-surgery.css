@@ -55,7 +55,7 @@
 .rs table { width: 100%; border-collapse: collapse; margin-top: 22px; }
 .rs th, .rs td { text-align: left; vertical-align: top; padding: 14px 18px 14px 0; border-bottom: 1px solid var(--line); }
 .rs thead th { border-bottom: 2px solid var(--navy); font-weight: 600; }
-.rs tbody th { font-weight: 600; width: 20%; }
+.rs tbody th { font-weight: 600; width: 24%; }
 .rs .rs-note { font-size: 15px; color: var(--soft); margin-top: 18px; }
 
 /* Questions and contact */
