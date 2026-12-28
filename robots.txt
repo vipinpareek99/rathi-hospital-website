@@ -15,7 +15,7 @@ Disallow: /admin/
 Disallow: /private/
 
 # Sitemap location
-Sitemap: https://rathihospitalsikar.com/sitemap.xml
+Sitemap: https://rathi-hospital-website.vercel.app/sitemap.xml
 
 # Crawl delay (in seconds)
 Crawl-delay: 1
