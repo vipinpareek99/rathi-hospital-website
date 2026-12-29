@@ -36,4 +36,10 @@
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
+    <url>
+        <loc>https://rathi-hospital-website.vercel.app/robotic-surgery.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.95</priority>
+    </url>
 </urlset>
